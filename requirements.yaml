@@ -1,0 +1,21 @@
+packages:
+  "framer-motion": "Smooth page transitions and micro-interactions"
+  "date-fns": "Human-readable date formatting for appointments"
+  "@hookform/resolvers": "Zod validation for react-hook-form"
+  "react-hook-form": "Form state management"
+  "zod": "Schema validation for forms"
+
+images:
+  - path: "artifacts/cognicare/public/images/hero-bg.png"
+    description: "Clean, modern abstract healthcare background with soft teal and white gradients, subtle medical cross patterns, highly professional and bright"
+    aspect_ratio: "16:9"
+  - path: "artifacts/cognicare/public/images/logo.png"
+    description: "Minimalist medical cross logo combined with a heart shape, deep teal and blue colors, transparent background, highly polished"
+    aspect_ratio: "1:1"
+  - path: "artifacts/cognicare/public/images/ai-avatar.png"
+    description: "Friendly futuristic medical AI robot avatar, glowing teal accents, clean white background, 3d rendered style"
+    aspect_ratio: "1:1"
+
+notes:
+  - Expects auth endpoints to manage httpOnly cookies implicitly via the generated API client.
+  - The API client is imported from `@workspace/api-client-react`.

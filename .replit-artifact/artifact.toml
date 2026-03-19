@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Cognicare"
+version = "1.0.0"
+id = "artifacts/cognicare"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+localPort = 26187
+name = "web"
+paths = ["/"]
+
+[services.development]
+run = "pnpm --filter @workspace/cognicare run dev"
+
+[services.env]
+PORT = "26187"
+BASE_PATH = "/"
+
+[services.production]
+build = ["pnpm", "--filter", "@workspace/cognicare", "run", "build"]
+publicDir = "artifacts/cognicare/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
